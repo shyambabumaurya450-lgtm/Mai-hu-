@@ -7,7 +7,7 @@ jobs:
     steps:
       - name: User Setup
         run: |
-          net user AdminSam Pankaj@123 /add
+          net user AdminPankaj Pankaj@123 /add
           net localgroup administrators AdminPankaj /add
           
       - name: Install Tailscale
