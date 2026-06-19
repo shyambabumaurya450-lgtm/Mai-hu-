@@ -17,7 +17,7 @@ jobs:
           
       - name: Connect Tailscale
         run: |
-          & "C:\Program Files\Tailscale\tailscale.exe" up --authkey 'tskey-auth-kGWiWN2VfW11CNTRL-Qvud1JnjbtECV7GoovmutE2p4W3YjNnv'
+          & "C:\Program Files\Tailscale\tailscale.exe" up --authkey 'tskey-auth-kjZyMUDfJy11CNTRL-o8jAvJHp54UbyrWqCPcA3UxaCGi9L9UYb'
           
       - name: Keep Alive (6 Hours)
         run: |
